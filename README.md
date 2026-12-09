@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> # ⚠️ This repository is archived
+>
+> Bestia development now happens in the **[bestia-behemoth monorepo](https://github.com/tfelix/bestia-behemoth)**.
+>
+> Please open issues and pull requests there. This repository gets no more updates.
+
 # Bestia-Voxel
 
 [![Build Status](https://travis-ci.org/tfelix/bestia-voxel.svg)](https://travis-ci.org/tfelix/bestia-voxel)
